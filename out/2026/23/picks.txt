@@ -1,0 +1,27 @@
+🏁 *Race picks* -- Abu Dhabi Grand Prix
+Yas Marina Circuit, Abu Dhabi
+
+📊 Top expected points:
+  RUS: 28.7 (p10 2.0 / p90 49.0)
+  ANT: 26.5 (p10 1.9 / p90 46.0)
+  LEC: 23.0 (p10 1.0 / p90 42.0)
+  HAM: 21.3 (p10 0.0 / p90 40.0)
+  NOR: 20.5 (p10 -9.0 / p90 41.0)
+
+🏗️ Captain suggestion: RUS (EV 57.3)
+
+📈 Likely price risers:
+  PIA: 100% (Δ+0.26M)
+  VER: 100% (Δ+0.28M)
+  ANT: 100% (Δ+0.26M)
+  NOR: 89% (Δ+0.18M)
+  COL: 89% (Δ+0.39M)
+
+📉 Likely budget losers -- think twice before backing these:
+  ALB: 99% (Δ-0.59M)
+  OCO: 98% (Δ-0.57M)
+  TSU: 98% (Δ-0.57M)
+  LIN: 98% (Δ-0.56M)
+  HIR: 96% (Δ-0.53M)
+
+🧩 Optimal team: HUL, BOT, CAM, BEA, HAD + Mercedes, Ferrari (173.5 pts, $99.3M)

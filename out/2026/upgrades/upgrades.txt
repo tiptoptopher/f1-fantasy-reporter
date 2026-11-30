@@ -1,5 +1,10 @@
 🔧 *2026 upgrade tracker*
-1 mentions checked · 0 measured effects
+3 mentions checked · 1 measured effects
+
+📈 Measured effects:
+  Aston Martin R21: n/a (n=3/1) -- no measurable edge vs field
 
 📰 Recent mentions:
-  [formula1.com] The RB22 tweaks that helped Verstappen take victory in Las Vegas (Red Bull)
+  [motorsport.com] Lewis Hamilton credits his own Ferrari requests after constructors' P2 sealed (Ferrari, Mercedes)
+  [motorsport.com] Red Bull reveals the extent of Max Verstappen's damage in F1 Qatar Grand Prix (Red Bull)
+  [autosport.com] Alonso: “We can't be competitive with the power unit we have” (Aston Martin)

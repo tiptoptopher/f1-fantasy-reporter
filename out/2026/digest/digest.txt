@@ -1,20 +1,22 @@
-F1 Fantasy daily digest -- 2026 round 22
-Generated 2026-11-24 18:54 UTC
+F1 Fantasy daily digest -- 2026 round 23
+Generated 2026-11-30 20:14 UTC
 
-Confirmed lineup changes: no qualifying or practice session data yet for round 22 (FP1 R22 2026: The data you are trying to access has not been loaded yet. See `Session.load`)
+Confirmed lineup changes: no qualifying or practice session data yet for round 23 (FP1 R23 2026: The data you are trying to access has not been loaded yet. See `Session.load`)
 
 LINEUP NEWS (rumoured/reported, not yet confirmed in session data):
-  - Who is Tom Hart? Meet Max Verstappen’s new race engineer [McLaren] -- https://www.formula1.com/en/latest/all.xml
+  - Audi loses F1 appeal over Tsunoda’s Italian GP restart – here’s why [Racing Bulls, Audi] (27 Nov) -- https://www.autosport.com/rss/f1/news/
 
 UPGRADE PACKAGES:
-  - The RB22 tweaks that helped Verstappen take victory in Las Vegas [Red Bull] -- https://www.formula1.com/en/latest/all.xml
+  - Alonso: “We can't be competitive with the power unit we have” [Aston Martin] (25 Nov) -- https://www.autosport.com/rss/f1/news/
+  - Lewis Hamilton credits his own Ferrari requests after constructors' P2 sealed [Ferrari, Mercedes] (30 Nov) -- https://www.motorsport.com/rss/f1/news/
+  - Red Bull reveals the extent of Max Verstappen's damage in F1 Qatar Grand Prix [Red Bull] (29 Nov) -- https://www.motorsport.com/rss/f1/news/
 
 PENALTIES / RELIABILITY:
-  - Who is Tom Hart? Meet Max Verstappen’s new race engineer [McLaren] -- https://www.formula1.com/en/latest/all.xml
-  - What's next for Herta after F1 2027 snub? [Cadillac] (24 Nov) -- https://www.autosport.com/rss/f1/news/
-  - Herta replaced at Hitech to end F2 season early (23 Nov) -- https://www.autosport.com/rss/f1/news/
-  - F1 plans two-team engine supply limit under 2030 V8 rules [Mercedes] (22 Nov) -- https://www.autosport.com/rss/f1/news/
-  - Hadjar penalised after backing up Russell in Las Vegas GP, Perez given grid drop for Qatar GP [Red Bull, Mercedes] (22 Nov) -- https://www.autosport.com/rss/f1/news/
-  - Verstappen hits back after Russell criticism: “He’s so far below my level” (22 Nov) -- https://www.autosport.com/rss/f1/news/
-  - “My mistake was to lift” – Why Antonelli lost power in Las Vegas GP victory battle (22 Nov) -- https://www.autosport.com/rss/f1/news/
-  - F1 Las Vegas GP: Verstappen wins thriller as Russell hits the wall late on [Mercedes] (22 Nov) -- https://www.autosport.com/rss/f1/news/
+  - F1 Qatar GP: Antonelli takes clean sweep of top spot in practice [Mercedes] (28 Nov) -- https://www.autosport.com/rss/f1/news/
+  - FIA explores DRS return alongside push-to-pass system for F1’s V8 engines (28 Nov) -- https://www.autosport.com/rss/f1/news/
+  - 100% wear in 15 laps – F1’s tyre challenges in Qatar far more extreme than Pirelli expected (28 Nov) -- https://www.autosport.com/rss/f1/news/
+  - F1 Qatar GP: Antonelli remains on top in FP2 stalled by two red flags (27 Nov) -- https://www.autosport.com/rss/f1/news/
+  - Audi loses F1 appeal over Tsunoda’s Italian GP restart – here’s why [Racing Bulls, Audi] (27 Nov) -- https://www.autosport.com/rss/f1/news/
+  - FIA details F1 engine freeze and imposes testing restrictions ahead of V8 return (27 Nov) -- https://www.autosport.com/rss/f1/news/
+  - F1 Qatar GP: Antonelli leads Russell in opening practice [Mercedes] (27 Nov) -- https://www.autosport.com/rss/f1/news/
+  - Sainz proposes intriguing DRS solution for F1 2030 (27 Nov) -- https://www.autosport.com/rss/f1/news/

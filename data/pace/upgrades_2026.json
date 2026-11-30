@@ -2,20 +2,70 @@
   "season": 2026,
   "mentions": [
     {
-      "source": "https://www.formula1.com/en/latest/all.xml",
-      "title": "The RB22 tweaks that helped Verstappen take victory in Las Vegas",
-      "summary": "Red Bull made tweaks to their RB22 for the Las Vegas Grand Prix, with a new front wing endplate to complement recent tweaks to the sidepod, as Mark Hughes explains, with technical illustrations from Giorgio Piola.",
-      "link": "https://www.formula1.com/en/latest/article/the-rb22-tweaks-that-helped-verstappen-take-victory-in-las-vegas.67NV2uD7vnuxKuW9SHi685",
-      "published_at": null,
+      "source": "https://www.autosport.com/rss/f1/news/",
+      "title": "Alonso: \u201cWe can't be competitive with the power unit we have\u201d",
+      "summary": "Fernando Alonso says Honda is \u201ca very long way behind\u201d its Formula 1 rivals and Aston Martin therefore \u201ccan\u2019t be competitive\u201d with the Japanese engine, albeit expressing hope for the future.<br />As F1 switched to power units featuring 47% electrical energy, Honda\u2019s new powertrain has been lacking both power and reliability. The ADUO upgrade introduced by the manufacturer at the Dutch ...<a class=\"more\" href=\"https://www.autosport.com/f1/news/fernando-alonso-we-cant-be-competitive-with-the-power-unit-we-have/10877607/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=uk\">Keep reading</a>",
+      "link": "https://www.autosport.com/f1/news/fernando-alonso-we-cant-be-competitive-with-the-power-unit-we-have/10877607/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published_at": "2026-11-25T09:16:47Z",
       "matched_keywords": [
-        "new front wing",
+        "upgrade"
+      ],
+      "constructors": [
+        "Aston Martin"
+      ],
+      "attributed_round": 21
+    },
+    {
+      "source": "https://www.motorsport.com/rss/f1/news/",
+      "title": "Lewis Hamilton credits his own Ferrari requests after constructors' P2 sealed",
+      "summary": "Ferrari left Losail on Sunday night far off the podium, yet with its primary late-season target locked down. By bringing home sixth and seventh behind Mercedes\u2019 dominant 1\u20132 - with Lewis Hamilton holding off team-mate Charles Leclerc by 0.483 seconds under late team orders - the Scuderia mathematically clinched second place in the 2026 constructors\u2019 championship on 531 points, moving 75 ...<a class=\"more\" href=\"https://www.motorsport.com/f1/news/lewis-hamilton-leclerc-followed-ferrari-upgrades-he-asked-for/10879339/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=www\">Keep reading</a>",
+      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-leclerc-followed-ferrari-upgrades-he-asked-for/10879339/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "published_at": "2026-11-30T10:23:24Z",
+      "matched_keywords": [
+        "upgrade"
+      ],
+      "constructors": [
+        "Ferrari",
+        "Mercedes"
+      ],
+      "attributed_round": 22
+    },
+    {
+      "source": "https://www.motorsport.com/rss/f1/news/",
+      "title": "Red Bull reveals the extent of Max Verstappen's damage in F1 Qatar Grand Prix",
+      "summary": "Max Verstappen managed to secure fourth in Formula 1's Qatar Grand Prix, but revealed that he had been carrying significant damage throughout the race at the Lusail International Circuit.<br />\"The problem already started on lap one. I had Isack going off in front of me and he punctured basically half of my car. So half of my front wing was delaminated and I had holes in my sidepod as well,\" ...<a class=\"more\" href=\"https://www.motorsport.com/f1/news/red-bull-reveals-the-extent-of-max-verstappens-damage-in-f1-qatar-grand-prix/10879233/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=www\">Keep reading</a>",
+      "link": "https://www.motorsport.com/f1/news/red-bull-reveals-the-extent-of-max-verstappens-damage-in-f1-qatar-grand-prix/10879233/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "published_at": "2026-11-29T20:16:07Z",
+      "matched_keywords": [
         "sidepod"
       ],
       "constructors": [
         "Red Bull"
       ],
-      "attributed_round": null
+      "attributed_round": 22
     }
   ],
-  "effects": []
+  "effects": [
+    {
+      "constructor": "Aston Martin",
+      "upgrade_round": 21,
+      "before_rounds": [
+        20,
+        19,
+        18
+      ],
+      "after_rounds": [
+        22
+      ],
+      "constructor_before_mean": 3.6373099388118737,
+      "constructor_after_mean": null,
+      "field_before_mean": 2.569561453198363,
+      "field_after_mean": null,
+      "constructor_delta": null,
+      "field_delta": null,
+      "relative_delta": null,
+      "n_before": 3,
+      "n_after": 1
+    }
+  ]
 }
